@@ -10,3 +10,6 @@ Welcome to the msp430g2-bootloader wiki!
 * http://embeddedfun.blogspot.com/2011/07/anatomy-of-hex-file.html
 * http://downloads.ti.com/docs/esd/SLAU131K/Content/SLAU131K_HTML/hex_conversion_utility_description.html
 * http://embeddedfun.blogspot.com/2011/07/anatomy-of-hex-file.html
+
+# Bootloader sample
+* https://www.feaser.com/openblt/doku.php
