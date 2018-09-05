@@ -13,3 +13,5 @@ Welcome to the msp430g2-bootloader wiki!
 
 # Bootloader sample
 * https://www.feaser.com/openblt/doku.php
+* http://picprog.strongedge.net/bootloader/bootloader.html
+* http://www.etc.ugal.ro/cchiculita/software/picbootloader.htm
